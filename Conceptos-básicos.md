@@ -1,4 +1,4 @@
-## ¿Qué puedo simular?
+## 1. ¿Qué puedo simular?
 
 
 ### Fortalezas
@@ -10,7 +10,7 @@
 
 ***
 
-## ¿Por dónde empezar?
+## 2. ¿Por dónde empezar?
 
 ### Prerrequisitos
 
