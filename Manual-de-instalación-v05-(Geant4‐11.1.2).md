@@ -1,4 +1,4 @@
-## 1. Prerequisites
+## Prerequisites
 
 OS recommended: Ubuntu 22.04
 
@@ -14,7 +14,7 @@ requires: qt4-dev-tools, freeglut3-dev, libmotif-dev, tk-dev
 
 `$ sudo apt-get install libxerces-c-dev qt4-dev-tools freeglut3-dev libmotif-dev tk-dev cmake libxpm-dev libxmu-dev libxi-dev`
 
-## 2. Building from source files
+## Building from source files
 
 Create a folder "geant4" in your system:
 
@@ -34,6 +34,6 @@ Download and copy [geant4.10.04](http://geant4.cern.ch/support/source/geant4.10.
 
 `$ sudo tar -zxvf geant4.10.04.p01.tar.gz`
 
-## 3. Running an example
+## Running an example
 
-## 4. References
+## References
