@@ -1,4 +1,4 @@
-VI UNIANDES PARTICLE DETECTOR SCHOOL
+**VI UNIANDES PARTICLE DETECTOR SCHOOL**
 
 1. [[Manual de instalación | Manual de instalación v05 (Geant4‐11.1.2)]]
 2. [[Conceptos básicos]]
