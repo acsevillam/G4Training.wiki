@@ -1,6 +1,6 @@
 Prueba
 
-1. [[a][Manual de instalación]]
+1. [Manual de instalación v05 (Geant4‐11.1.2)][Manual de instalación]
 2. [[Conceptos básicos]]
 3. [[Ejercicio 1:]]
 4. [[Ejercicio 2:]]
