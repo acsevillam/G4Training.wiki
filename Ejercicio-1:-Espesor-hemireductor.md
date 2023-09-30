@@ -156,6 +156,8 @@ _Testing1/src/T1DetectorContruction.cc => Step 4E_
 
 ## Scoring
 
+Step 5. Guarde la información de los eventos que depositan energía en el volumen sensible
+
 _Testing1/src/T1ActionInitialization.cc => Step 5A - Step 5B_
 
 >Agregar:
@@ -178,6 +180,14 @@ _Testing1/src/T1ActionInitialization.cc => Step 5D_
 >```c++  
 > SetUserAction(new T1SteppingAction(eventAction));
 >```
+
+_Testing1/src/T1ActionInitialization.cc => Step 5E_
+
+>Agregar:
+>```c++  
+> fScoringVolumeVector.push_back(sdCube_log);
+>```
+
 
 ## Ejecución de la simulación
 
