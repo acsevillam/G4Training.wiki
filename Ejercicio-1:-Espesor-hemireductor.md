@@ -57,9 +57,9 @@ G4Material* Water = nist->FindOrBuildMaterial("G4_WATER");
 El listado completo de los materiales que pueden ser construidos mediante la clase _G4NistManager_ se presenta en ([Geant4 Material Database](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Appendix/materialNames.html))
 
 
-**Step 1. Modifique el material del volumen "mundo" a aire**  
+**Step 2. Modifique el material del volumen "mundo" a aire**  
 
-_Testing1/src/T1DetectorContruction.cc => Step 1A_
+_Testing1/src/T1DetectorContruction.cc => Step 2A_
 >```c++  
 >G4Material* Vacuum = nist->FindOrBuildMaterial("G4_Galactic");
 >```
@@ -68,7 +68,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 1A_
 > G4Material* Air = nist->FindOrBuildMaterial("G4_AIR");
 > ```
 
-_Testing1/src/T1DetectorContruction.cc => Step 1B_
+_Testing1/src/T1DetectorContruction.cc => Step 2B_
 
 >```c++  
 >auto world_log = new G4LogicalVolume(world_geo,Vacuum,"world_log");
@@ -78,7 +78,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 1B_
 >auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
 >```
 
-**Step 2. Modifique el material del volumen "sensible" a NaI**  
+**Step 3. Modifique el material del volumen "sensible" a NaI**  
 
 ***
 
@@ -90,16 +90,16 @@ _Testing1/src/T1DetectorContruction.cc => Step 1B_
 | Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
 | Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación en volumen madre (Traslación y Rotación) ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
 
-**Step 3. Agregue un nuevo volumen al setup**
+**Step 4. Agregue un nuevo volumen al setup**
 
-_Testing1/src/T1DetectorContruction.cc => Step 3A_
+_Testing1/src/T1DetectorContruction.cc => Step 4A_
 
 >Agregar:
 >```c++  
 >G4Material* Pb = nist->FindOrBuildMaterial("G4_Pb");
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 3B_
+_Testing1/src/T1DetectorContruction.cc => Step 4B_
 
 >Agregar:
 >```c++
@@ -107,7 +107,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 3B_
 >auto leadLayer_geo = new G4Box("leadLayer_geo", leadLayer_dx, leadLayer_dy, leadLayer_dz);
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 3C_
+_Testing1/src/T1DetectorContruction.cc => Step 4C_
 
 >Agregar:
 >```c++
@@ -120,7 +120,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 3C_
 >leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 3D_
+_Testing1/src/T1DetectorContruction.cc => Step 4D_
 
 >Agregar:
 >```c++
@@ -134,7 +134,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 3D_
 >    true);                         //overlaps checking
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 3E_
+_Testing1/src/T1DetectorContruction.cc => Step 4E_
 >```c++  
 >    G4ThreeVector(0,0,0),   	    //at (0,0,0)
 >```
