@@ -17,7 +17,7 @@ El listado completo de los materiales que pueden ser construidos mediante la cla
 
 **Step 1. Modifique el material del volumen "mundo" a aire**  
 
-_Testing1/src/T1DetectorContruction.cc => Step1A_
+_Testing1/src/T1DetectorContruction.cc => Step 1A_
 
 ```c++  
 G4Material* Vacuum = nist->FindOrBuildMaterial("G4_Galactic");
@@ -29,7 +29,7 @@ Cambiar por:
 G4Material* Air = nist->FindOrBuildMaterial("G4_AIR");
 ```
 
-_Testing1/src/T1DetectorContruction.cc:49_
+_Testing1/src/T1DetectorContruction.cc => Step 1B_
 
 ```c++  
 auto world_log = new G4LogicalVolume(world_geo,Vacuum,"world_log");
