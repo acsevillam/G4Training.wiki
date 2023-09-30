@@ -22,6 +22,8 @@ donde N es el número de núcleos disponibles del equipo.
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/497d4b74-cc91-4ee7-98ab-f0bfcae1af56" alt="drawing" width="800"/>
 </p>
 
+# Procedimiento
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/e0c94051-14ee-4d89-9d13-00895b29a651" alt="drawing" width="800"/>
 </p>
