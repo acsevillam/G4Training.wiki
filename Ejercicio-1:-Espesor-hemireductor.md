@@ -1,11 +1,19 @@
 Para este ejercicio vamos a tomar como punto de partida el código de _Testing1_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso _/home/acsevillam/workspace/G4WORK_, clonamos de GitHub el código de _Testing1_ y renombramos el directorio usando los comandos:
 
 ```shell
+cd /home/acsevillam/workspace/G4WORK
+```
+
+```shell
 git clone -b Testing1 https://github.com/acsevillam/G4Training
 mv G4Training Testing1
 ```
 
 Con el objetivo de verificar que todo funciona correctamente procedemos a compilar el código por defecto de _Testing1_:
+
+```shell
+cd /home/acsevillam/workspace/G4WORK
+```
 
 ```shell
 mkdir Testing1-build
