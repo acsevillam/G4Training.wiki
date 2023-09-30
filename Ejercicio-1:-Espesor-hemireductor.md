@@ -41,9 +41,9 @@ Cambiar por:
 auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
 ```
 
-***
-
 **Step 2. Modifique el material del volumen "sensible" a NaI**  
+
+***
 
 ### Volúmenes geométrico, lógico y físico
 
@@ -84,7 +84,17 @@ leadLayerVisAtt->SetVisibility(true);
 leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
 ```
 
+_Testing1/src/T1DetectorContruction.cc => Step 3D_
 
-
+```c++
+new G4PVPlacement(0,               //no rotation
+    G4ThreeVector(-50*cm,0,0),     //at (0,0,0)
+    leadLayer_log,                 //its logical volume
+    "leadLayer_phys",              //its name
+    motherVolume,                  //its mother  volume
+    false,                         //no boolean operation
+    0,                             //copy number
+    true);                         //overlaps checking
+```
 
 [[Análsis de datos | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
