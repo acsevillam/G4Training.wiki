@@ -1,3 +1,5 @@
+Para este ejercicio vamos a tomar como punto de partida el código de _Testing1_ descrito en la sección anterior, con este fin abrimos una terminal en el directorio de trabajo, en nuestro caso _/home/acsevilla/workspace/G4WORK_ 
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/497d4b74-cc91-4ee7-98ab-f0bfcae1af56" alt="drawing" width="800"/>
 </p>
