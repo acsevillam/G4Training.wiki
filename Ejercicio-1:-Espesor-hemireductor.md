@@ -136,7 +136,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 4D_
 >Agregar:
 >```c++
 >new G4PVPlacement(0,               //no rotation
->    G4ThreeVector(-50*cm,0,0),     //at (0,0,0)
+>    G4ThreeVector(0,0,0),          //at (0,0,0)
 >    leadLayer_log,                 //its logical volume
 >    "leadLayer_phys",              //its name
 >    motherVolume,                  //its mother  volume
