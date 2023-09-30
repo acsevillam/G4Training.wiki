@@ -124,6 +124,8 @@ _Testing1/src/T1DetectorContruction.cc => Step 3D_
 
 ## Scoring
 
+## Ejecución de la simulación
+
 ## Análisis de datos
 
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb]]
