@@ -53,5 +53,18 @@ auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
 | Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
 | Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación en volumen madre (Traslación y Rotación) ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
 
+**Step 3. Agregue un nuevo volumen al setup**  
+
+dd
+
+Agregue el siguiente fragmento de código en:
+
+Testing1/src/T1DetectorContruction.cc:49
+
+```c++  
+auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
+```
+
+
 
 [[Análsis de datos | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
