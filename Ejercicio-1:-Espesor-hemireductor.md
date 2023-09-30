@@ -59,17 +59,29 @@ dd
 
 Agregue el siguiente fragmento de código en 
 
-_Testing1/src/T1DetectorContruction.cc:49_
+_Testing1/src/T1DetectorContruction.cc => Step 3A_
 
 ```c++  
 G4Material* Pb = nist->FindOrBuildMaterial("G4_Pb");
 ```
 
-_Testing1/src/T1DetectorContruction.cc:49_
+_Testing1/src/T1DetectorContruction.cc => Step 3B_
 
 ```c++
 G4double leadLayer_dx = (10./2.)*mm, leadLayer_dy=(50./2.)*cm, leadLayer_dz=leadLayer_dy;
 auto leadLayer_geo = new G4Box("leadLayer_geo", leadLayer_dx, leadLayer_dy, leadLayer_dz);
+```
+
+_Testing1/src/T1DetectorContruction.cc => Step 3C_
+
+```c++
+auto leadLayer_log = new G4LogicalVolume(leadLayer_geo,Pb,"leadLayer_log");
+
+G4VisAttributes* leadLayerVisAtt;
+leadLayerVisAtt= new G4VisAttributes(G4Colour(1.0,1.0,0.0,1.0));
+leadLayerVisAtt->SetVisibility(true);
+
+leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
 ```
 
 
