@@ -156,6 +156,29 @@ _Testing1/src/T1DetectorContruction.cc => Step 4E_
 
 ## Scoring
 
+_Testing1/src/T1ActionInitialization.cc => Step 5A - Step 5B_
+
+>Agregar:
+>```c++  
+> auto runAction = new T1RunAction;
+> SetUserAction(runAction);
+>```
+
+_Testing1/src/T1ActionInitialization.cc => Step 5C_
+
+>Agregar:
+>```c++  
+> auto eventAction = new T1EventAction(runAction);
+> SetUserAction(eventAction);
+>```
+
+_Testing1/src/T1ActionInitialization.cc => Step 5D_
+
+>Agregar:
+>```c++  
+> SetUserAction(new T1SteppingAction(eventAction));
+>```
+
 ## Ejecución de la simulación
 
 ## Análisis de datos
