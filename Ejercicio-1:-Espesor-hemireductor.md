@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/70e23cb1-980f-4f6c-9f92-12737a1e1a85" alt="drawing" width="800"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/497d4b74-cc91-4ee7-98ab-f0bfcae1af56" alt="drawing" width="800"/>
 </p>
 
 <p align="center">
