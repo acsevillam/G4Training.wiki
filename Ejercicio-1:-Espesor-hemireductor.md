@@ -32,8 +32,6 @@ donde N es el número de núcleos disponibles del equipo.
 
 ## Geometría
 
-***
-
 ### Materiales
 
 En G4 los materiales se definen a partir de instancias de las clases: _G4Material_ > _G4Element_ > _G4Isotope_. Sin embargo, los materiales utilizados comúnmente en aplicaciones como detectores, blindajes, bioquímica, HEP, entre otros; se encuentran predefinidos y pueden ser construidos por medio del método _FindOrBuildMaterial("NombreClave")_ de la clase _G4NistManager_, así:
