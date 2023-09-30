@@ -42,6 +42,12 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 
 ## Generador de primarios
 
+**Particle Gun**  
+Se define para todo un conjunto de eventos (run) una única posición, momentum, energía y tipo de partícula iniciales.
+
+**General Particle Source (GPS)**  
+Permite definir pasando un archivo macro al momento de ejecutar la simulación, las condiciones iniciales de un conjunto de eventos (run) de acuerdo a distribuciones de posición, energía y dirección. 
+
 **Step 1. Cambiar la energía cinética (K) del haz de fotones**  
 
 _Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
