@@ -6,5 +6,5 @@
 4. [[Conceptos básicos | 4. Conceptos básicos]]
 5. Ejercicios:
     * [[Ejercicio 1: Espesor hemireductor]]
-    * [[Ejercicio 2: Perfil de dosis en profundidad (PDD)]]
-    * [[Ejercicio 3: Rango]]
+<>    * [[Ejercicio 2: Perfil de dosis en profundidad (PDD)]]
+<>    * [[Ejercicio 3: Rango]]
