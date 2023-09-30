@@ -134,6 +134,15 @@ _Testing1/src/T1DetectorContruction.cc => Step 3D_
 >    true);                         //overlaps checking
 >```
 
+_Testing1/src/T1DetectorContruction.cc => Step 3E_
+>```c++  
+>    G4ThreeVector(0,0,0),   	    //at (0,0,0)
+>```
+> Cambiar por:
+> ```c++  
+>    G4ThreeVector(50*cm,0,0),      //at (50,0,0) cm
+> ```
+
 ## Scoring
 
 ## Ejecución de la simulación
