@@ -26,6 +26,8 @@ donde N es el número de núcleos disponibles del equipo.
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/e0c94051-14ee-4d89-9d13-00895b29a651" alt="drawing" width="800"/>
 </p>
 
+## Generador de primarios
+
 ## Geometría
 
 ***
