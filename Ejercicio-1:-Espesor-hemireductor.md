@@ -48,7 +48,7 @@ auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
 ### Volúmenes geométrico, lógico y físico
 
 | Volumen    | Clase de G4       | Descripción |
-| ---------- | ----------------- | ------------- |
+| ------- | ----------------- | ------------- |
 | Geométrico (Sólidos) | G4VSolid | Forma, dimensiones, operaciones booleanas ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomSolids.html)) |
 | Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
 | Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación respecto a volumen madre (Traslación y Rotación)  ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
