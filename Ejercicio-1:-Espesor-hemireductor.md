@@ -1,5 +1,8 @@
 ## Geometría
 
+<img width="736" alt="img003" src="https://github.com/acsevillam/G4Training/assets/34175617/04986b5b-9222-45e9-bbb6-5e68c6365fb1">
+
+
 ***
 
 ### Materiales
@@ -18,28 +21,23 @@ El listado completo de los materiales que pueden ser construidos mediante la cla
 **Step 1. Modifique el material del volumen "mundo" a aire**  
 
 _Testing1/src/T1DetectorContruction.cc => Step 1A_
-
-```c++  
-G4Material* Vacuum = nist->FindOrBuildMaterial("G4_Galactic");
-```
-
-Cambiar por:
-
-```c++  
-G4Material* Air = nist->FindOrBuildMaterial("G4_AIR");
-```
+>```c++  
+>G4Material* Vacuum = nist->FindOrBuildMaterial("G4_Galactic");
+>```
+> Cambiar por:
+> ```c++  
+> G4Material* Air = nist->FindOrBuildMaterial("G4_AIR");
+> ```
 
 _Testing1/src/T1DetectorContruction.cc => Step 1B_
 
-```c++  
-auto world_log = new G4LogicalVolume(world_geo,Vacuum,"world_log");
-```
-
-Cambiar por:
-
-```c++  
-auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
-```
+>```c++  
+>auto world_log = new G4LogicalVolume(world_geo,Vacuum,"world_log");
+>```  
+>Cambiar por:
+>```c++  
+>auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
+>```
 
 **Step 2. Modifique el material del volumen "sensible" a NaI**  
 
@@ -61,40 +59,44 @@ Agregue el siguiente fragmento de código en
 
 _Testing1/src/T1DetectorContruction.cc => Step 3A_
 
-```c++  
-G4Material* Pb = nist->FindOrBuildMaterial("G4_Pb");
-```
+>Agregar:
+>```c++  
+>G4Material* Pb = nist->FindOrBuildMaterial("G4_Pb");
+>```
 
 _Testing1/src/T1DetectorContruction.cc => Step 3B_
 
-```c++
-G4double leadLayer_dx = (10./2.)*mm, leadLayer_dy=(50./2.)*cm, leadLayer_dz=leadLayer_dy;
-auto leadLayer_geo = new G4Box("leadLayer_geo", leadLayer_dx, leadLayer_dy, leadLayer_dz);
-```
+>Agregar:
+>```c++
+>G4double leadLayer_dx = (10./2.)*mm, leadLayer_dy=(50./2.)*cm, leadLayer_dz=leadLayer_dy;
+>auto leadLayer_geo = new G4Box("leadLayer_geo", leadLayer_dx, leadLayer_dy, leadLayer_dz);
+>```
 
 _Testing1/src/T1DetectorContruction.cc => Step 3C_
 
-```c++
-auto leadLayer_log = new G4LogicalVolume(leadLayer_geo,Pb,"leadLayer_log");
-
-G4VisAttributes* leadLayerVisAtt;
-leadLayerVisAtt= new G4VisAttributes(G4Colour(1.0,1.0,0.0,1.0));
-leadLayerVisAtt->SetVisibility(true);
-
-leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
-```
+>Agregar:
+>```c++
+>auto leadLayer_log = new G4LogicalVolume(leadLayer_geo,Pb,"leadLayer_log");
+>
+>G4VisAttributes* leadLayerVisAtt;
+>leadLayerVisAtt= new G4VisAttributes(G4Colour(1.0,1.0,0.0,1.0));
+>leadLayerVisAtt->SetVisibility(true);
+>
+>leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
+>```
 
 _Testing1/src/T1DetectorContruction.cc => Step 3D_
 
-```c++
-new G4PVPlacement(0,               //no rotation
-    G4ThreeVector(-50*cm,0,0),     //at (0,0,0)
-    leadLayer_log,                 //its logical volume
-    "leadLayer_phys",              //its name
-    motherVolume,                  //its mother  volume
-    false,                         //no boolean operation
-    0,                             //copy number
-    true);                         //overlaps checking
-```
+>Agregar:
+>```c++
+>new G4PVPlacement(0,               //no rotation
+>    G4ThreeVector(-50*cm,0,0),     //at (0,0,0)
+>    leadLayer_log,                 //its logical volume
+>    "leadLayer_phys",              //its name
+>    motherVolume,                  //its mother  volume
+>    false,                         //no boolean operation
+>    0,                             //copy number
+>    true);                         //overlaps checking
+>```
 
 [[Análsis de datos | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
