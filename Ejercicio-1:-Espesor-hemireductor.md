@@ -17,6 +17,16 @@ make -jN
 ```
 donde N es el número de núcleos disponibles del equipo.
 
+A continuación ejecutamos la simulación en modo de interfaz gráfica:
+
+```shell
+./Testing1
+```
+Una vez se inicialice la simulación, en la barra de comandos de la interfaz de G4 podemos correr 100 eventos por medio del comando:
+
+```shell
+/run/beamOn 100
+```
 
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/497d4b74-cc91-4ee7-98ab-f0bfcae1af56" alt="drawing" width="800"/>
