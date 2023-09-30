@@ -42,6 +42,17 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 
 ## Generador de primarios
 
+**Step 1. Cambiar la energía cinética (K) del haz de fotones**  
+
+_Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
+>```c++  
+> fParticleGun->SetParticleEnergy(1.*MeV);
+>```
+> Cambiar por:
+> ```c++  
+> fParticleGun->SetParticleEnergy(662.*keV);
+> `
+
 ## Geometría
 
 ### Materiales
