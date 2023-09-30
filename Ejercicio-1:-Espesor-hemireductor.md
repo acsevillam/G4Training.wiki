@@ -1,20 +1,59 @@
-## (Step 1) Modificar la geometría
+## Geometría
+
+***
+
+### Materiales
+
+En G4 los materiales se definen a partir de instancias de las clases: _G4Material_ > _G4Element_ > _G4Isotope_. Sin embargo, los materiales utilizados comúnmente en aplicaciones como detectores, blindajes, bioquímica, HEP, entre otros; se encuentran predefinidos y pueden ser construidos por medio del método _FindOrBuildMaterial("NombreClave")_ de la clase _G4NistManager_, así:
 
 ```c++
 // Get nist material manager 
-G4NistManager* nist = G4NistManager::Instance();  
+G4NistManager* nist = G4NistManager::Instance();
+G4Material* Water = nist->FindOrBuildMaterial("G4_WATER");  
 ```
 
-**Cambiar el material de el volumen "mundo" a aire**
+El listado completo de los materiales que pueden ser construidos mediante la clase _G4NistManager_ se presenta en ([Geant4 Material Database](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Appendix/materialNames.html))
 
-<p style="font-size: 9pt; padding-bottom: 0px; margin-bottom: 0;">Testing1/src/T1DetectorContruction.cc:27-28</p>  
 
-```c++ 
-// Define materials  
+**Step 1. Modifique el material del volumen "mundo" a aire**  
+
+Testing1/src/T1DetectorContruction.cc:28
+
+```c++  
 G4Material* Vacuum = nist->FindOrBuildMaterial("G4_Galactic");
 ```
 
+Cambiar por:
 
+```c++  
+G4Material* Air = nist->FindOrBuildMaterial("G4_AIR");
+```
 
+Testing1/src/T1DetectorContruction.cc:49
+
+```c++  
+auto world_log = new G4LogicalVolume(world_geo,Vacuum,"world_log");
+```
+
+Cambiar por:
+
+```c++  
+auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
+```
+
+***
+
+**Step 2. Modifique el material del volumen "sensible" a NaI**  
+
+### Volúmenes geométrico, lógico y físico
+
+ 
+```mermaid
+graph TD;
+    Vólumen Geométrico-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 
 [[Análsis de datos | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
