@@ -51,7 +51,7 @@ auto world_log = new G4LogicalVolume(world_geo,Air,"world_log");
 | ------- | ----------------- | ------------- |
 | Geométrico (Sólidos) | G4VSolid | Forma, dimensiones, operaciones booleanas ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomSolids.html)) |
 | Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
-| Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación respecto a volumen madre (Traslación y Rotación)  ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
+| Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación en volumen madre (Traslación y Rotación)  ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
 
 
 [[Análsis de datos | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
