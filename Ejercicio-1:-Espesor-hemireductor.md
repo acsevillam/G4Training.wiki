@@ -1,4 +1,9 @@
-Para este ejercicio vamos a tomar como punto de partida el código de _Testing1_ descrito en la sección anterior, con este fin abrimos una terminal en el directorio de trabajo, en nuestro caso _/home/acsevilla/workspace/G4WORK_ 
+Para este ejercicio vamos a tomar como punto de partida el código de _Testing1_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso _/home/acsevillam/workspace/G4WORK_, y clonamos de GitHub el código de _Testing1_ y renombramos el directorio usando el comando:
+
+```shell
+git clone -b Testing1 https://github.com/acsevillam/G4Training
+mv G4Training Testing1
+```
 
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/497d4b74-cc91-4ee7-98ab-f0bfcae1af56" alt="drawing" width="800"/>
