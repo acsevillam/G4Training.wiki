@@ -1,4 +1,4 @@
-Para este ejercicio vamos a tomar como punto de partida el código de _Testing1_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso _$G4WORK=/home/acsevillam/workspace/G4WORK_, clonamos de GitHub el código de _Testing1_ y renombramos el directorio usando los comandos:
+Para este ejercicio vamos a tomar como punto de partida el código de _Testing1_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso `$G4WORK=/home/acsevillam/workspace/G4WORK`, clonamos de GitHub el código de _Testing1_ y renombramos el directorio usando los comandos:
 
 ```shell
 cd $G4WORK
