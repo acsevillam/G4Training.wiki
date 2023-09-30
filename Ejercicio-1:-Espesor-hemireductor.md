@@ -1,7 +1,6 @@
 ## Geometría
 
-<img width="736" alt="img003" src="https://github.com/acsevillam/G4Training/assets/34175617/04986b5b-9222-45e9-bbb6-5e68c6365fb1">
-
+<img width="747" alt="img003" src="https://github.com/acsevillam/G4Training/assets/34175617/70e23cb1-980f-4f6c-9f92-12737a1e1a85">
 
 ***
 
