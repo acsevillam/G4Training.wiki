@@ -78,11 +78,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 1B_
 | Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
 | Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación en volumen madre (Traslación y Rotación) ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
 
-**Step 3. Agregue un nuevo volumen al setup**  
-
-dd
-
-Agregue el siguiente fragmento de código en 
+**Step 3. Agregue un nuevo volumen al setup**
 
 _Testing1/src/T1DetectorContruction.cc => Step 3A_
 
