@@ -51,7 +51,7 @@ _Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
 > Cambiar por:
 > ```c++  
 > fParticleGun->SetParticleEnergy(662.*keV);
-> `
+> ```
 
 ## Geometría
 
