@@ -125,3 +125,8 @@ _Testing1/mac/run1.mac => Step 3D_
 ## Análisis de datos
 
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
+
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/3ccb4813-2fa0-4efb-a98a-64630a2ca482" alt="img006" width="800"/>
+</p>
+
