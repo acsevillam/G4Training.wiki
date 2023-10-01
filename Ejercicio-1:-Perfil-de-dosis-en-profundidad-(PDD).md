@@ -119,3 +119,9 @@ _Testing1/mac/run1.mac => Step 3D_
 >```shell 
 > /score/dumpQuantityToFile Mesh2 eDep eDep_profile.out
 >```
+
+## Ejecución de la simulación
+
+## Análisis de datos
+
+[[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
