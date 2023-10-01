@@ -1,5 +1,3 @@
-# Geant4 Virtual Machine
-
 ## Installing the Geant4 virtual machine
 
 The Geant4 Virtual Machine provides a recent version of the Geant4 source code, examples and libraries; it includes a compiler and extra software such as a large set of visualisation libraries and analysis tools.  It provides a fully working Geant4 system.
