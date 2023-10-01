@@ -193,10 +193,21 @@ _Testing1/src/T1ActionInitialization.cc => Step 5E_
 
 ## Ejecución de la simulación
 
+Step 6. Guarde la información de los eventos que depositan energía en el volumen sensible
+
+_Testing1/mac/run1.mac => Step 6A_
+
+>Agregar:
+>```c++  
+> /run/beamOn 1000000
+> /run/beamOn 1000000
+> /run/beamOn 1000000
+> /run/beamOn 1000000
+>```
+
 ## Análisis de datos
 
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb]]
-
 
 <p align="left">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="400"/>
