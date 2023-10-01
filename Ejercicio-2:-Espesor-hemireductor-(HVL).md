@@ -199,8 +199,8 @@ _Testing1/src/T1ActionInitialization.cc => Step 5E_
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb]]
 
 
-<p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="300"/>
+<p align="left">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="500"/>
 </p>
 
 
