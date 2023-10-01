@@ -29,8 +29,7 @@ There is a choice of Virtual machine host software. The following is what we rec
 [Fusion 12.2.5](https://docs.vmware.com/en/VMware-Fusion/12.2.5/rn/vmware-fusion-1225release-notes/index.html), supports macOS versions 11 Big Sur and later (i.e. 12 Monterey and 13 Ventura);
 [Fusion 12.1.2](https://docs.vmware.com/en/VMware-Fusion/12.1.2/rn/VMware-Fusion-1212-Release-Notes.html), supports macOS versions 10.15 (Catalina) and later (i.e. 11 Big Sur and 12 Monterey);
 [Fusion 11.5.7](https://docs.vmware.com/en/VMware-Fusion/11.5.0/rn/VMware-Fusion-1157-Release-Notes.html) for macOS 10.14 (Mojave) or 10.15 (Catalina) [download](https://my.vmware.com/web/vmware/downloads/details?downloadGroup=FUS-1157&productId=798&rPId=43704)
-On macOS (Macs with Apple M1/M2 chip) [Parallels Desktop](https://www.parallels.com/) has a [download for evaluation](https://www.parallels.com/products/desktop/welcome-trial/); it is a commercial product (after the evaluation period of 14 days, a license must be purchased to keep using it).  The versions we found to work is:
-[Parallels Desktop 18](https://www.parallels.com/products/desktop/), the latest, supporting macOS version 13 Ventura;
+On macOS (Macs with Apple M1/M2 chip) [Parallels Desktop](https://www.parallels.com/) has a [download for evaluation](https://www.parallels.com/products/desktop/welcome-trial/); it is a commercial product (after the evaluation period of 14 days, a license must be purchased to keep using it).
 
 If you identify issues with the recommended software or versions, please inform us.
 
