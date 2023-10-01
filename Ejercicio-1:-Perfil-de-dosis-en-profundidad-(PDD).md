@@ -118,6 +118,7 @@ _Testing1/mac/run1.mac => Step 3D_
 >Agregar:
 >```shell 
 > /score/dumpQuantityToFile Mesh2 eDep eDep_profile.out
+> /score/dumpQuantityToFile Mesh2 protonCellFlux dose_profile.out
 >```
 
 ## Ejecución de la simulación
