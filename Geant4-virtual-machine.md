@@ -12,28 +12,34 @@ The following information is a summary of the key steps for installing Geant4 vi
 
 Make sure that your computer meets the minimum requirements:
 
-Windows or Linux users : desktop or laptop PC running Windows (preferably 10)
-Linux: desktop or laptop PC with a recent Linux release (able to run [VMware workstation for Linux](https://www.vmware.com/uk/products/workstation-player/workstation-player-evaluation.html))
-Mac users : Mac with a recent version of macOS (capable of running the virtualization software below)
-at least 30 GB of free disk space available
-at least   4 GB of RAM available for the virtual machine on the PC or Mac - so likely a total of at least 6 or 8 GB installed.
-Step 2: Obtain a Virtual Machine 'player'
+  **Windows or Linux users :** desktop or laptop PC running Windows (preferably 10) Linux: desktop or laptop PC with a recent Linux release (able to run [VMware workstation for Linux](https://www.vmware.com/uk/products/workstation-player/workstation-player-evaluation.html))
+
+  **Mac users :** Mac with a recent version of macOS (capable of running the virtualization software below) at least 30 GB of free disk space available at least 4 GB of RAM available for the virtual machine on the PC or Mac - so likely a total of at least 6 or 8 GB installed.
+
+### Step 2: Obtain a Virtual Machine 'player' 
+
 There is a choice of Virtual machine host software. The following is what we recommend:
 
-On Windows you can choose between [VMware Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) (free for non-commercial, personal and home use) or [VMWare Workstation Pro](https://www.vmware.com/products/workstation-pro/faqs.html#installation).
-On Linux the [VM Workstation Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) can be [obtained ](https://www.vmware.com/go/getplayer-linux)for use and evaluation.
-On macOS [VMware Fusion](https://www.vmware.com/products/fusion.html) has a [download for evaluation](https://www.vmware.com/products/fusion/fusion-evaluation.html), but is a commercial product (after the evaluation period of 30 days, a license must be purchased to keep using it).  Note that the versions we found to work are:
+  On Windows you can choose between [VMware Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) (free for non-commercial, personal and home use) or [VMWare Workstation Pro](https://www.vmware.com/products/workstation-pro/faqs.html#installation).
+  
+  On Linux the [VM Workstation Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) can be [obtained ](https://www.vmware.com/go/getplayer-linux)for use and evaluation.
+
+  On macOS [VMware Fusion](https://www.vmware.com/products/fusion.html) has a [download for evaluation](https://www.vmware.com/products/fusion/fusion-evaluation.html), but is a commercial product (after the evaluation period of 30 days, a license must be purchased to keep using it).  Note that the versions we found to work are:
 [Fusion 13.0.1](https://docs.vmware.com/en/VMware-Fusion/13.0.1/rn/vmware-fusion-1301-release-notes/index.html), the latest, supports macOS versions 12 Monterey and later (i.e. 13 Ventura);
 [Fusion 12.2.5](https://docs.vmware.com/en/VMware-Fusion/12.2.5/rn/vmware-fusion-1225release-notes/index.html), supports macOS versions 11 Big Sur and later (i.e. 12 Monterey and 13 Ventura);
 [Fusion 12.1.2](https://docs.vmware.com/en/VMware-Fusion/12.1.2/rn/VMware-Fusion-1212-Release-Notes.html), supports macOS versions 10.15 (Catalina) and later (i.e. 11 Big Sur and 12 Monterey);
 [Fusion 11.5.7](https://docs.vmware.com/en/VMware-Fusion/11.5.0/rn/VMware-Fusion-1157-Release-Notes.html) for macOS 10.14 (Mojave) or 10.15 (Catalina) [download](https://my.vmware.com/web/vmware/downloads/details?downloadGroup=FUS-1157&productId=798&rPId=43704)
 On macOS (Macs with Apple M1/M2 chip) [Parallels Desktop](https://www.parallels.com/) has a [download for evaluation](https://www.parallels.com/products/desktop/welcome-trial/); it is a commercial product (after the evaluation period of 14 days, a license must be purchased to keep using it).  The versions we found to work is:
 [Parallels Desktop 18](https://www.parallels.com/products/desktop/), the latest, supporting macOS version 13 Ventura;
+
 If you identify issues with the recommended software or versions, please inform us.
-Step 3: Obtain the Geant4 virtual machine
+
+### Step 3: Obtain the Geant4 virtual machine
+
 Obtain the Virtual machine file which corresponds to your player, and uncompress it:
 
-Download the  Geant4 Virtual Machine.  Note that the VM file is quite large (>18 GBytes), and may take a long time to download (will depend greatly on your network bandwidth). 
+Download the Geant4 Virtual Machine.  Note that the VM file is quite large (>18 GBytes), and may take a long time to download (will depend greatly on your network bandwidth).
+ 
 The file to download is located at: 
 [VMware VM - Geant4 11.1.1](https://heberge.cenbg.in2p3.fr/G4VM/Vmware/Stable/geant4.11.1.1) (VMware on Intel chips)
 [VMware VM - Geant4 11.1.1](https://heberge.cenbg.in2p3.fr/G4VM/Vmware/Stable/M1) (VMware on macOS/M1 or M2 chips)
