@@ -39,3 +39,28 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/e0942b07-11fe-43b2-a61b-5efa2f247ea2" alt="drawing" width="800"/>
 </p>
+
+## Generador de primarios
+
+**Particle Gun**  
+Se define para todo un conjunto de eventos (run) una única posición, momentum, energía y tipo de partícula iniciales.
+
+**Step 1. Cambiar la energía cinética (K) del haz de fotones**  
+
+_Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
+>```c++  
+> particleTable->FindParticle(particleName="gamma");
+>```
+> Cambiar por:
+> ```c++  
+> particleTable->FindParticle(particleName="proton");
+> ```
+
+_Testing1/src/T1PrimaryGeneratorAction.cc => Step 1B_
+>```c++  
+> fParticleGun->SetParticleEnergy(1.*MeV);
+>```
+> Cambiar por:
+> ```c++  
+> fParticleGun->SetParticleEnergy(200.*MeV);
+> ```
