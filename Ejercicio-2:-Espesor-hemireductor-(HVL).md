@@ -200,7 +200,7 @@ _Testing1/src/T1ActionInitialization.cc => Step 5E_
 
 
 <p align="left">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="500"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="400"/>
 </p>
 
 
