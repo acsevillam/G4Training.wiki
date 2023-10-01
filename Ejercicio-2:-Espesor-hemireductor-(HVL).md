@@ -45,9 +45,6 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 **Particle Gun**  
 Se define para todo un conjunto de eventos (run) una única posición, momentum, energía y tipo de partícula iniciales.
 
-**General Particle Source (GPS)**  
-Permite definir pasando un archivo macro al momento de ejecutar la simulación, las condiciones iniciales de un conjunto de eventos (run) de acuerdo a distribuciones de posición, energía y dirección. 
-
 **Step 1. Cambiar la energía cinética (K) del haz de fotones**  
 
 _Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
@@ -200,4 +197,10 @@ _Testing1/src/T1ActionInitialization.cc => Step 5E_
 ## Análisis de datos
 
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb]]
+
+
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="300"/>
+</p>
+
 
