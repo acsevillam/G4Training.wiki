@@ -64,3 +64,25 @@ _Testing1/src/T1PrimaryGeneratorAction.cc => Step 1B_
 > ```c++  
 > fParticleGun->SetParticleEnergy(200.*MeV);
 > ```
+
+## Geometría
+
+### Volúmenes geométrico, lógico y físico
+
+| Volumen    | Clase de G4       | Descripción |
+| ------- | ----------------- | ------------- |
+| Geométrico | G4VSolid | Forma, dimensiones, operaciones booleanas ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomSolids.html)) |
+| Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
+| Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación en volumen madre (Traslación y Rotación) ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
+
+**Step 2. Agregue un nuevo volumen al setup**
+
+_Testing1/src/T1DetectorContruction.cc => Step 2A_
+
+>```c++  
+> G4double sdCube_dx = (2./2.)*cm, sdCube_dy=sdCube_dx, sdCube_dz=sdCube_dx;
+>```
+> Cambiar por:
+> ```c++  
+> G4double sdCube_dx = (50./2.)*cm, sdCube_dy=sdCube_dx, sdCube_dz=sdCube_dx;
+> ```
