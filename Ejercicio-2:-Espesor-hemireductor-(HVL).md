@@ -153,7 +153,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 4E_
 >```
 > Cambiar por:
 > ```c++  
->    G4ThreeVector(50*cm,0,0),      //at (50,0,0) cm
+>    G4ThreeVector(100*cm,0,0),     //at (100,0,0) cm
 > ```
 
 ## Scoring
