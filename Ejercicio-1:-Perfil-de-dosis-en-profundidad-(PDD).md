@@ -91,7 +91,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 2A_
 
 Step 3. Guarde la información de los eventos que depositan energía en el volumen sensible
 
-_Testing1/Testing1.cc => Step 3A
+_Testing1/Testing1.cc => Step 3A_
 
 >Agregar:
 >```c++  
@@ -99,21 +99,21 @@ _Testing1/Testing1.cc => Step 3A
 > scoringManager->SetVerboseLevel(1);
 >```
 
-_Testing1/mac/init_vis.mac => Step 3B
+_Testing1/mac/init_vis.mac => Step 3B_
 
 >Agregar:
 >```shell 
 > /control/execute mac/scorers.mac
 >```
 
-_Testing1/mac/run1.mac => Step 3C
+_Testing1/mac/run1.mac => Step 3C_
 
 >Agregar:
 >```shell 
 > /control/execute mac/scorers.mac
 >```
 
-_Testing1/mac/run1.mac => Step 3D
+_Testing1/mac/run1.mac => Step 3D_
 
 >Agregar:
 >```shell 
