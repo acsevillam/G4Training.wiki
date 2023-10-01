@@ -20,11 +20,11 @@ Make sure that your computer meets the minimum requirements:
 
 There is a choice of Virtual machine host software. The following is what we recommend:
 
-  On Windows you can choose between [VMware Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) (free for non-commercial, personal and home use) or [VMWare Workstation Pro](https://www.vmware.com/products/workstation-pro/faqs.html#installation).
+  ***On Windows*** you can choose between [VMware Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) (free for non-commercial, personal and home use) or [VMWare Workstation Pro](https://www.vmware.com/products/workstation-pro/faqs.html#installation).
   
-  On Linux the [VM Workstation Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) can be [obtained ](https://www.vmware.com/go/getplayer-linux)for use and evaluation.
+  ***On Linux*** the [VM Workstation Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) can be [obtained ](https://www.vmware.com/go/getplayer-linux)for use and evaluation.
 
-  On macOS [VMware Fusion](https://www.vmware.com/products/fusion.html) has a [download for evaluation](https://www.vmware.com/products/fusion/fusion-evaluation.html), but is a commercial product (after the evaluation period of 30 days, a license must be purchased to keep using it).  Note that the versions we found to work are:
+  ***On macOS*** [VMware Fusion](https://www.vmware.com/products/fusion.html) has a [download for evaluation](https://www.vmware.com/products/fusion/fusion-evaluation.html), but is a commercial product (after the evaluation period of 30 days, a license must be purchased to keep using it).  Note that the versions we found to work are:
 [Fusion 13.0.1](https://docs.vmware.com/en/VMware-Fusion/13.0.1/rn/vmware-fusion-1301-release-notes/index.html), the latest, supports macOS versions 12 Monterey and later (i.e. 13 Ventura);
 [Fusion 12.2.5](https://docs.vmware.com/en/VMware-Fusion/12.2.5/rn/vmware-fusion-1225release-notes/index.html), supports macOS versions 11 Big Sur and later (i.e. 12 Monterey and 13 Ventura);
 [Fusion 12.1.2](https://docs.vmware.com/en/VMware-Fusion/12.1.2/rn/VMware-Fusion-1212-Release-Notes.html), supports macOS versions 10.15 (Catalina) and later (i.e. 11 Big Sur and 12 Monterey);
