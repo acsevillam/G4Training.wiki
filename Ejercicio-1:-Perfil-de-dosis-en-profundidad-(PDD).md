@@ -86,3 +86,36 @@ _Testing1/src/T1DetectorContruction.cc => Step 2A_
 > ```c++  
 > G4double sdCube_dx = (50./2.)*cm, sdCube_dy=sdCube_dx, sdCube_dz=sdCube_dx;
 > ```
+
+## Scoring
+
+Step 3. Guarde la información de los eventos que depositan energía en el volumen sensible
+
+_Testing1/Testing1.cc => Step 3A
+
+>Agregar:
+>```c++  
+> G4ScoringManager * scoringManager = G4ScoringManager::GetScoringManager();
+> scoringManager->SetVerboseLevel(1);
+>```
+
+_Testing1/mac/init_vis.mac => Step 3B
+
+>Agregar:
+>```shell 
+> /control/execute mac/scorers.mac
+>```
+
+_Testing1/mac/run1.mac => Step 3C
+
+>Agregar:
+>```shell 
+> /control/execute mac/scorers.mac
+>```
+
+_Testing1/mac/run1.mac => Step 3D
+
+>Agregar:
+>```shell 
+> /score/dumpQuantityToFile Mesh2 eDep eDep_profile.out
+>```
