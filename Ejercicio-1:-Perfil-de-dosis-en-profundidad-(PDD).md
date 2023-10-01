@@ -1,0 +1,41 @@
+[[Home]]
+
+Para este ejercicio vamos a tomar como punto de partida el código de _[Testing1](https://github.com/acsevillam/G4Training/tree/Testing1)_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso `$G4WORK=/home/acsevillam/workspace/G4WORK`, clonamos de GitHub el código fuente y renombramos el directorio usando los comandos:
+
+```shell
+cd $G4WORK
+git clone -b Testing1 https://github.com/acsevillam/G4Training
+mv G4Training Testing1
+```
+
+Con el objetivo de verificar que todo funciona correctamente procedemos a compilar el código por defecto de _Testing1_:
+
+```shell
+cd $G4WORK
+mkdir Testing1-build
+cd Testing1-build
+cmake ../Testing1
+make -jN
+```
+donde N es el número de núcleos disponibles del equipo.
+
+A continuación ejecutamos la simulación en modo de interfaz gráfica:
+
+```shell
+./Testing1
+```
+Una vez se inicialice la simulación, en la barra de comandos de la interfaz de G4 podemos correr 100 eventos por medio del comando:
+
+```shell
+/run/beamOn 100
+```
+
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/a7fa0342-f417-4fdf-b07e-ab6cdad5cd42" alt="drawing" width="800"/>
+</p>
+
+# ¡Manos a la obra!
+
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/e0942b07-11fe-43b2-a61b-5efa2f247ea2" alt="drawing" width="800"/>
+</p>
