@@ -29,15 +29,14 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 ```shell
 /run/beamOn 100
 ```
-
 <p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/497d4b74-cc91-4ee7-98ab-f0bfcae1af56" alt="drawing" width="800"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/f3546a73-bd50-4b85-8968-95131c355181" alt="img003" width="800"/>
 </p>
 
 # ¡Manos a la obra!
 
 <p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/e0c94051-14ee-4d89-9d13-00895b29a651" alt="drawing" width="800"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/cab6c269-552f-4897-80cc-a777bf943d3f" alt="img005" width="800"/>
 </p>
 
 ## Generador de primarios
