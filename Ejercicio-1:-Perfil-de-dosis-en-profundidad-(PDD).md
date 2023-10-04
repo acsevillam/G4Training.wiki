@@ -18,7 +18,7 @@ Con el objetivo de verificar que todo funciona correctamente procedemos a compil
 cd $G4WORK
 mkdir Testing1_1-build
 cd Testing1_1-build
-cmake ../Testing1
+cmake ../Testing1_1
 make -jN
 ```
 donde N es el número de núcleos disponibles del equipo.
