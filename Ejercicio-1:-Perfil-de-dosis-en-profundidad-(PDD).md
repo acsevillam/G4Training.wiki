@@ -35,6 +35,8 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 /run/beamOn 100
 ```
 
+**Problema predefinido en Testing1**
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/a7fa0342-f417-4fdf-b07e-ab6cdad5cd42" alt="drawing" width="800"/>
 </p>
