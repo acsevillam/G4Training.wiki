@@ -122,14 +122,14 @@ En G4, la definición de la geometría a simular se realiza en tres niveles o ti
 
 **Step 4. Agregue un nuevo volumen al setup**
 
-_Testing1/src/T1DetectorContruction.cc => Step 4A_
+_Testing1/src/T1DetectorContruction.cc:95 => Step 4A_
 
 >Agregar:
 >```c++  
 >G4Material* Pb = nist->FindOrBuildMaterial("G4_Pb");
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 4B_
+_Testing1/src/T1DetectorContruction.cc:105 => Step 4B_
 
 >Agregar:
 >```c++
@@ -137,7 +137,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 4B_
 >auto leadLayer_geo = new G4Box("leadLayer_geo", leadLayer_dx, leadLayer_dy, leadLayer_dz);
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 4C_
+_Testing1/src/T1DetectorContruction.cc:120 => Step 4C_
 
 >Agregar:
 >```c++
@@ -150,7 +150,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 4C_
 >leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 4D_
+_Testing1/src/T1DetectorContruction.cc:148 => Step 4D_
 
 >Agregar:
 >```c++
@@ -164,7 +164,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 4D_
 >    true);                         //overlaps checking
 >```
 
-_Testing1/src/T1DetectorContruction.cc => Step 4E_
+_Testing1/src/T1DetectorContruction.cc:161 => Step 4E_
 >```c++  
 >    G4ThreeVector(0,0,0),   	    //at (0,0,0)
 >```
@@ -177,7 +177,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 4E_
 
 Step 5. Guarde la información de los eventos que depositan energía en el volumen sensible
 
-_Testing1/src/T1ActionInitialization.cc => Step 5A - Step 5B_
+_Testing1/src/T1ActionInitialization.cc:19 - 28 => Step 5A - Step 5B_
 
 >Agregar:
 >```c++  
@@ -185,7 +185,7 @@ _Testing1/src/T1ActionInitialization.cc => Step 5A - Step 5B_
 > SetUserAction(runAction);
 >```
 
-_Testing1/src/T1ActionInitialization.cc => Step 5C_
+_Testing1/src/T1ActionInitialization.cc:32 => Step 5C_
 
 >Agregar:
 >```c++  
@@ -193,14 +193,14 @@ _Testing1/src/T1ActionInitialization.cc => Step 5C_
 > SetUserAction(eventAction);
 >```
 
-_Testing1/src/T1ActionInitialization.cc => Step 5D_
+_Testing1/src/T1ActionInitialization.cc:36 => Step 5D_
 
 >Agregar:
 >```c++  
 > SetUserAction(new T1SteppingAction(eventAction));
 >```
 
-_Testing1/src/T1ActionInitialization.cc => Step 5E_
+_Testing1/src/T1DetectorConstruction.cc:141 => Step 5E_
 
 >Agregar:
 >```c++  
@@ -212,14 +212,14 @@ _Testing1/src/T1ActionInitialization.cc => Step 5E_
 
 Step 6. Guarde la información de los eventos que depositan energía en el volumen sensible
 
-_Testing1/mac/run1.mac => Step 6A_
+_Testing1/mac/run1.mac:24 => Step 6A_
 
 >Agregar:
 >```c++  
-> /run/beamOn 1000000
-> /run/beamOn 1000000
-> /run/beamOn 1000000
-> /run/beamOn 1000000
+> /run/beamOn 100000
+> /run/beamOn 100000
+> /run/beamOn 100000
+> /run/beamOn 100000
 >```
 
 ## Análisis de datos
