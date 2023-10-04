@@ -112,6 +112,8 @@ _Testing1/src/T1DetectorContruction.cc => Step 2B_
 
 ### Volúmenes geométrico, lógico y físico
 
+En G4, la definición de la geometría a simular se realiza en tres niveles o tipo de volúmenes que deben ser definidos:
+
 | Volumen    | Clase de G4       | Descripción |
 | ------- | ----------------- | ------------- |
 | Geométrico | G4VSolid | Forma, dimensiones, operaciones booleanas ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomSolids.html)) |
