@@ -110,7 +110,7 @@ _Testing1/src/T1DetectorContruction.cc:111 => Step 2A_
 
 ## Scoring
 
-Step 3. Guarde la información de la energía depositada en el volumen sensible:
+**Step 3. Guarde la información de la energía depositada en el volumen sensible:**
 
 _Testing1/Testing1.cc:45 => Step 3A_
 
