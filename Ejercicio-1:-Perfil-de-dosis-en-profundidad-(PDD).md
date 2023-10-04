@@ -199,7 +199,7 @@ Para ejecutar una corrida larga de la simulación no es necesario activar la int
 </p>
 
 <p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/4196b69e-3c32-4503-93ec-c76d1332742e" alt="img006" width="800"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/4196b69e-3c32-4503-93ec-c76d1332742e" alt="img006" width="400"/>
 </p>
 
 
