@@ -168,6 +168,8 @@ Para ejecutar una corrida larga de la simulación no es necesario activar la int
 
 ## Análisis de datos
 
+Cómo resultado de la ejecución de la simulación fueron creados dos archivos en la ubicación `$G4WORK/Testing1/analysis` con los resultados de nuestra simulación. 
+
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
 
 **Single proton vs proton beam**
