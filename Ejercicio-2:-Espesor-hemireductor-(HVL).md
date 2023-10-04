@@ -52,6 +52,8 @@ El objetivo ahora es modificar el código de Testing1 para modelar la situación
 
 ***Pregunta problema: ¿Cuál es el espesor hemireductor equivalente en Pb para un haz de fotones de 662keV?***
 
+En principio, podemos identificar que archivos de nuestra simulación debemos modificar. En este caso será: T1PrimaryGeneratorAction.cc (Energía del haz) y T1DetectorContruction.cc (Materiales, volumen geométrico, lógico y físico). Sin embargo, también será necesario incluir instrucciones adicionales con el objeto de colectar y almacenar los datos que son importantes para resolver la pregunta problema.
+
 ## Generador de primarios
 
 **Particle Gun**  
