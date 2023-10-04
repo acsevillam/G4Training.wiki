@@ -194,5 +194,12 @@ Para ejecutar una corrida larga de la simulación no es necesario activar la int
 
 **Fluencia de protones en profundidad y rango proyectado**
 
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/00f3e254-7cba-4c25-a1bb-42f461800032" alt="img006" width="800"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/4196b69e-3c32-4503-93ec-c76d1332742e" alt="img006" width="800"/>
+</p>
 
 
