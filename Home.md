@@ -1,8 +1,5 @@
 Welcome to the G4Training wiki!
 
-<img
-  src="https://github.com/acsevillam/G4Training/assets/34175617/701f4ed1-8320-47e4-a1fa-38e282a19bf5"
-  style="width: 300px; height: 337px; object-fit: cover;"
-/>
-
-![microbeam](https://github.com/acsevillam/G4Training/assets/34175617/701f4ed1-8320-47e4-a1fa-38e282a19bf5)
+<img alt="microbeam" width="250" src="https://github.com/acsevillam/G4Training/assets/34175617/8fec2cc4-a025-4a2c-8d2b-a356b8f80eb5" />
+<img alt="microbeam" width="250" src="https://github.com/acsevillam/G4Training/assets/34175617/8fec2cc4-a025-4a2c-8d2b-a356b8f80eb5" />
+<img alt="microbeam" width="250" src="https://github.com/acsevillam/G4Training/assets/34175617/8fec2cc4-a025-4a2c-8d2b-a356b8f80eb5" />
