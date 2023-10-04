@@ -197,7 +197,7 @@ Resultado de la ejecución de la simulación fueron creados dos archivos en la u
 **Fluencia de protones en profundidad y rango proyectado**
 
 <p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/00f3e254-7cba-4c25-a1bb-42f461800032" alt="img006" width="800"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/00f3e254-7cba-4c25-a1bb-42f461800032" alt="img006" width="750"/>
 </p>
 
 <p align="center">
