@@ -142,6 +142,14 @@ _Testing1/mac/run1.mac:30 => Step 3D_
 
 ## Ejecución de la simulación
 
+Para ejecutar una corrida larga de la simulación no es necesario activar la interfaz gráfica de G4, para ello vamos a ejecutar nuestra simulación en modo shell o consola utilizando el comando:
+
+>Agregar:
+>```shell 
+> cd $G4WORK/Testing1_1-build
+> ./Testing1 mac/run1.mac
+>```
+
 ## Análisis de datos
 
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
