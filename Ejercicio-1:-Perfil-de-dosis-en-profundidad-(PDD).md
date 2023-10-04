@@ -138,8 +138,8 @@ _Testing1/mac/run1.mac:30 => Step 3D_
 
 >Agregar:
 >```shell 
-> /score/dumpQuantityToFile Mesh2 eDep eDep_profile.out
-> /score/dumpQuantityToFile Mesh2 protonCellFlux dose_profile.out
+> /score/dumpQuantityToFile Mesh2 dose analysis/dose_profile.out
+> /score/dumpQuantityToFile Mesh2 protonCellFlux analysis/dose_profile.out
 >```
 
 El listado completo de los primitive scorers disponibles en G4 se presenta en ([Geant4 Primitive Scorers](https://indico.cern.ch/event/866056/contributions/3648985/attachments/2110177/3551456/Scoring.pdf))
