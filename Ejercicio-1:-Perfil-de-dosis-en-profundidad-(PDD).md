@@ -9,15 +9,15 @@ G4WORK=~/workspace/G4WORK
 ```shell
 cd $G4WORK
 git clone -b Testing1 https://github.com/acsevillam/G4Training
-mv G4Training Testing1
+mv G4Training Testing1_1
 ```
 
 Con el objetivo de verificar que todo funciona correctamente procedemos a compilar el código por defecto de _Testing1_:
 
 ```shell
 cd $G4WORK
-mkdir Testing1-build
-cd Testing1-build
+mkdir Testing1_1-build
+cd Testing1_1-build
 cmake ../Testing1
 make -jN
 ```
