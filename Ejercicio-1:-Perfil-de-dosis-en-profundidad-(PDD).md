@@ -1,6 +1,10 @@
 [[Home]]
 
-Para este ejercicio vamos a tomar como punto de partida el código de _[Testing1](https://github.com/acsevillam/G4Training/tree/Testing1)_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso `G4WORK=/home/acsevillam/workspace/G4WORK`, clonamos de GitHub el código fuente y renombramos el directorio usando los comandos:
+Para este ejercicio vamos a tomar como punto de partida el código de _[Testing1](https://github.com/acsevillam/G4Training/tree/Testing1)_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso `G4WORK=~/workspace/G4WORK`, clonamos de GitHub el código fuente y renombramos el directorio usando los comandos:
+
+```shell
+G4WORK=~/workspace/G4WORK
+```
 
 ```shell
 cd $G4WORK
