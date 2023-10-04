@@ -61,7 +61,7 @@ Se define para todo un conjunto de eventos (run) una única posición, momentum,
 
 **Step 1. Cambiar la energía cinética (K) del haz de fotones**  
 
-_Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
+_Testing1/src/T1PrimaryGeneratorAction.cc:33 => Step 1A_
 >```c++  
 > fParticleGun->SetParticleEnergy(1.*MeV);
 >```
@@ -87,7 +87,7 @@ El listado completo de los materiales que pueden ser construidos mediante la cla
 
 **Step 2. Modifique el material del volumen "mundo" a aire**  
 
-_Testing1/src/T1DetectorContruction.cc => Step 2A_
+_Testing1/src/T1DetectorContruction.cc:41 => Step 2A_
 >```c++  
 >G4Material* Vacuum = nist->FindOrBuildMaterial("G4_Galactic");
 >```
@@ -96,7 +96,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 2A_
 > G4Material* Air = nist->FindOrBuildMaterial("G4_AIR");
 > ```
 
-_Testing1/src/T1DetectorContruction.cc => Step 2B_
+_Testing1/src/T1DetectorContruction.cc:59 => Step 2B_
 
 >```c++  
 >auto world_log = new G4LogicalVolume(world_geo,Vacuum,"world_log");
