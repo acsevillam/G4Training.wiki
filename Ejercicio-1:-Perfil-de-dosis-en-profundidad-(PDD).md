@@ -94,9 +94,9 @@ _Testing1/src/T1PrimaryGeneratorAction.cc:33 => Step 1B_
 | Lógico     | G4LogicalVolume   | Volumen geométrico + Material ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomLogical.html)) |
 | Físico     | G4VPhysicalVolume | Volumen lógico + Ubicación en volumen madre (Traslación y Rotación) ([ver más](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/Geometry/geomPhysical.html)) |
 
-**Step 2. Agregue un nuevo volumen al setup**
+**Step 2. Modifique el tamaño del volumen sensible**
 
-_Testing1/src/T1DetectorContruction.cc => Step 2A_
+_Testing1/src/T1DetectorContruction.cc:111 => Step 2A_
 
 >```c++  
 > G4double sdCube_dx = (2./2.)*cm, sdCube_dy=sdCube_dx, sdCube_dz=sdCube_dx;
@@ -110,7 +110,7 @@ _Testing1/src/T1DetectorContruction.cc => Step 2A_
 
 Step 3. Guarde la información de los eventos que depositan energía en el volumen sensible
 
-_Testing1/Testing1.cc => Step 3A_
+_Testing1/Testing1.cc:45 => Step 3A_
 
 >Agregar:
 >```c++  
@@ -118,21 +118,21 @@ _Testing1/Testing1.cc => Step 3A_
 > scoringManager->SetVerboseLevel(1);
 >```
 
-_Testing1/mac/init_vis.mac => Step 3B_
+_Testing1/mac/init_vis.mac:17 => Step 3B_
 
 >Agregar:
 >```shell 
 > /control/execute mac/scorers.mac
 >```
 
-_Testing1/mac/run1.mac => Step 3C_
+_Testing1/mac/run1.mac:18 => Step 3C_
 
 >Agregar:
 >```shell 
 > /control/execute mac/scorers.mac
 >```
 
-_Testing1/mac/run1.mac => Step 3D_
+_Testing1/mac/run1.mac:30 => Step 3D_
 
 >Agregar:
 >```shell 
