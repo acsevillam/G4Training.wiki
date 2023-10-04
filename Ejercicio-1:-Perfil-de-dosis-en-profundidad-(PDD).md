@@ -64,7 +64,7 @@ En principio, podemos identificar que archivos de nuestra simulación debemos mo
 **Particle Gun**  
 Se define para todo un conjunto de eventos (run) una única posición, momentum, energía y tipo de partícula iniciales.
 
-**Step 1. Cambiar la energía cinética (K) del haz de fotones**  
+**Step 1. Cambiar el tipo de partícula a 'proton' y modificar su energía cinética (K)**  
 
 _Testing1/src/T1PrimaryGeneratorAction.cc:28 => Step 1A_
 >```c++  
