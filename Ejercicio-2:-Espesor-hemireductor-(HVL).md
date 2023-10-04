@@ -1,20 +1,20 @@
 [[Home]]
 
-Para este ejercicio vamos a tomar como punto de partida el código de _[Testing1](https://github.com/acsevillam/G4Training/tree/Testing1)_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso `$G4WORK=/home/acsevillam/workspace/G4WORK`, clonamos de GitHub el código fuente y renombramos el directorio usando los comandos:
+Para este ejercicio vamos a tomar como punto de partida el código de _[Testing1](https://github.com/acsevillam/G4Training/tree/Testing1)_ descrito en la sección anterior. Con este propósito en mente abrimos una terminal en el directorio de trabajo, en nuestro caso `G4WORK=~/workspace/G4WORK`, clonamos de GitHub el código fuente y renombramos el directorio usando los comandos:
 
 ```shell
 cd $G4WORK
 git clone -b Testing1 https://github.com/acsevillam/G4Training
-mv G4Training Testing1
+mv G4Training Testing1_2
 ```
 
 Con el objetivo de verificar que todo funciona correctamente procedemos a compilar el código por defecto de _Testing1_:
 
 ```shell
 cd $G4WORK
-mkdir Testing1-build
-cd Testing1-build
-cmake ../Testing1
+mkdir Testing1_2-build
+cd Testing1_2-build
+cmake ../Testing1_2
 make -jN
 ```
 donde N es el número de núcleos disponibles del equipo.
