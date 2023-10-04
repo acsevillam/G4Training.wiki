@@ -35,6 +35,12 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 /run/beamOn 100
 ```
 
+Para cerrar la interfaz gráfica de G4 debemos escribir el comando:
+
+```shell
+exit
+```
+
 **Problema predefinido en Testing1**
 
 <p align="center">
