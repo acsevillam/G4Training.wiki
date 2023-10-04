@@ -201,7 +201,7 @@ Resultado de la ejecución de la simulación fueron creados dos archivos en la u
 </p>
 
 <p align="center">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/4196b69e-3c32-4503-93ec-c76d1332742e" alt="img006" width="400"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/4196b69e-3c32-4503-93ec-c76d1332742e" alt="img006" width="450"/>
 </p>
 
 
