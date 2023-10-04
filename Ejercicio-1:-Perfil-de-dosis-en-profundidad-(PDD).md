@@ -66,7 +66,7 @@ Se define para todo un conjunto de eventos (run) una única posición, momentum,
 
 **Step 1. Cambiar la energía cinética (K) del haz de fotones**  
 
-_Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
+_Testing1/src/T1PrimaryGeneratorAction.cc:28 => Step 1A_
 >```c++  
 > particleTable->FindParticle(particleName="gamma");
 >```
@@ -75,7 +75,7 @@ _Testing1/src/T1PrimaryGeneratorAction.cc => Step 1A_
 > particleTable->FindParticle(particleName="proton");
 > ```
 
-_Testing1/src/T1PrimaryGeneratorAction.cc => Step 1B_
+_Testing1/src/T1PrimaryGeneratorAction.cc:33 => Step 1B_
 >```c++  
 > fParticleGun->SetParticleEnergy(1.*MeV);
 >```
