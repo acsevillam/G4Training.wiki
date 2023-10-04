@@ -19,9 +19,10 @@ cd $G4WORK
 mkdir Testing1_1-build
 cd Testing1_1-build
 cmake ../Testing1_1
-make -jN
+#make -jN
+make -j2
 ```
-donde N es el número de núcleos disponibles del equipo.
+donde N es el número de núcleos disponibles del equipo, por ejemplo nosotros utilizaremos N=2.
 
 A continuación ejecutamos la simulación en modo de interfaz gráfica:
 
