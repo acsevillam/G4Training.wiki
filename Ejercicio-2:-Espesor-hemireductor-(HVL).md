@@ -227,9 +227,34 @@ _Testing1/mac/run1.mac:24 => Step 6A_
 > /run/beamOn 100000
 >```
 
+Previo al proceso de ejecución, es requerido compilar de nuevo la simulación con los cambios realizados, para ello utilizamos los comandos:
+
+```
+cd $G4WORK/Testing1_2-build
+#make -jN
+make -j2
+````
+
+donde N es el número de núcleos disponibles del equipo, por ejemplo nosotros utilizaremos N=2.
+
+y verificamos que todo esté funcionando bien simulando 1 evento a través de la interfaz gráfica de G4:
+
+```
+./Testing1
+```
+
+cuando se abra la ventana de la aplicación, lanzamos un evento escribiendo la instrucción `/run/beamOn 1` en la línea de comandos de G4.
+
+Para ejecutar una corrida larga de la simulación no es necesario activar la interfaz gráfica de G4, para ello vamos a ejecutar nuestra simulación en modo shell o consola utilizando el comando:
+
+```
+ cd $G4WORK/Testing1_2-build
+ ./Testing1 mac/run1.mac
+```
+
 ## Análisis de datos
 
-[[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb]]
+Resultado de la ejecución de la simulación se imprime en la terminal la facción de eventos que fueron detectados (o depositaron energía en el volumen sensible). Ahora ejecute la simulación para diferentes espesores de Pb entre 1 - 10 mm y registre los datos en el arreglo disponible en el siguiente notebook de python ([Google colab](https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb)). Luego de registrar los datos resultado de la simulación debemos correr todas las celdas.
 
 <p align="left">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="400"/>
