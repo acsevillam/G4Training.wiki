@@ -257,7 +257,7 @@ Para ejecutar una corrida larga de la simulación no es necesario activar la int
 Resultado de la ejecución de la simulación se imprime en la terminal la facción de eventos que fueron detectados (o depositaron energía en el volumen sensible). Ahora ejecute la simulación para diferentes espesores de Pb entre 1 - 10 mm y registre los datos en el arreglo disponible en el siguiente notebook de python ([Google colab](https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/HVL.ipynb)). Luego de registrar los datos resultado de la simulación debemos correr todas las celdas.
 
 <p align="left">
-<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="400"/>
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/8ea75594-9575-460a-aa15-7d4a5f81d69a" alt="img007" width="450"/>
 </p>
 
 
