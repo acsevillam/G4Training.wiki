@@ -84,7 +84,6 @@ G4Material* Water = nist->FindOrBuildMaterial("G4_WATER");
 
 El listado completo de los materiales que pueden ser construidos mediante la clase _G4NistManager_ se presenta en ([Geant4 Material Database](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Appendix/materialNames.html))
 
-
 **Step 2. Modifique el material del volumen "mundo" a aire**  
 
 _Testing1/src/T1DetectorContruction.cc:41 => Step 2A_
@@ -129,6 +128,8 @@ _Testing1/src/T1DetectorContruction.cc:95 => Step 4A_
 >G4Material* Pb = nist->FindOrBuildMaterial("G4_Pb");
 >```
 
+***Volumen geométrico:***
+
 _Testing1/src/T1DetectorContruction.cc:105 => Step 4B_
 
 >Agregar:
@@ -136,6 +137,8 @@ _Testing1/src/T1DetectorContruction.cc:105 => Step 4B_
 >G4double leadLayer_dx = (10./2.)*mm, leadLayer_dy=(50./2.)*cm, leadLayer_dz=leadLayer_dy;
 >auto leadLayer_geo = new G4Box("leadLayer_geo", leadLayer_dx, leadLayer_dy, leadLayer_dz);
 >```
+
+***Volumen lógico:***
 
 _Testing1/src/T1DetectorContruction.cc:120 => Step 4C_
 
@@ -149,6 +152,8 @@ _Testing1/src/T1DetectorContruction.cc:120 => Step 4C_
 >
 >leadLayer_log -> SetVisAttributes(leadLayerVisAtt);
 >```
+
+***Volumen físico:***
 
 _Testing1/src/T1DetectorContruction.cc:148 => Step 4D_
 
