@@ -49,9 +49,15 @@ exit
 
 # ¡Manos a la obra!
 
+El objetivo ahora es modificar el código de Testing1 para modelar la situación que se describe a continuación:
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/e0942b07-11fe-43b2-a61b-5efa2f247ea2" alt="drawing" width="800"/>
 </p>
+
+***Pregunta problema: ¿Cómo es el deposito de dosis (energía por unidad de masa) en profundidad para un haz de protones de uso en radioterapia?***
+
+En principio, podemos identificar que archivos de nuestra simulación debemos modificar. En este caso será: T1PrimaryGeneratorAction.cc y T1DetectorContruction.cc. Sin embargo, también será necesario incluir instrucciones adicionales con el objeto de colectar y almacenar los datos que son importantes para resolver la pregunta problema.
 
 ## Generador de primarios
 
