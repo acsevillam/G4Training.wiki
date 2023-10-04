@@ -142,13 +142,29 @@ _Testing1/mac/run1.mac:30 => Step 3D_
 
 ## Ejecución de la simulación
 
+Previo al proceso de ejecución, es requerido compilar de nuevo la simulación con los cambios realizados, para ello utilizamos los comandos:
+
+```shell 
+cd $G4WORK/Testing1_1-build
+#make -jN
+make -j2
+```
+donde N es el número de núcleos disponibles del equipo, por ejemplo nosotros utilizaremos N=2.
+
+y verificamos que todo esté funcionando bien simulando 1 evento a través de la interfaz gráfica de G4:
+
+```shell 
+./Testing1
+```
+
+cuando se abra la ventana de la aplicación, lanzamos un evento escribiendo la instrucción `/run/beamOn 1` en la línea de comandos de G4.
+
 Para ejecutar una corrida larga de la simulación no es necesario activar la interfaz gráfica de G4, para ello vamos a ejecutar nuestra simulación en modo shell o consola utilizando el comando:
 
->Agregar:
->```shell 
-> cd $G4WORK/Testing1_1-build
-> ./Testing1 mac/run1.mac
->```
+```shell 
+ cd $G4WORK/Testing1_1-build
+ ./Testing1 mac/run1.mac
+```
 
 ## Análisis de datos
 
