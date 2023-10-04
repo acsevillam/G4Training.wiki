@@ -15,7 +15,8 @@ cd $G4WORK
 mkdir Testing1_2-build
 cd Testing1_2-build
 cmake ../Testing1_2
-make -jN
+#make -jN
+make -j2
 ```
 donde N es el número de núcleos disponibles del equipo.
 
@@ -29,15 +30,27 @@ Una vez se inicialice la simulación, en la barra de comandos de la interfaz de 
 ```shell
 /run/beamOn 100
 ```
+
+Para cerrar la interfaz gráfica de G4 debemos escribir el comando:
+
+```shell
+exit
+```
+**Problema predefinido en Testing1**
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/f3546a73-bd50-4b85-8968-95131c355181" alt="img003" width="800"/>
 </p>
 
 # ¡Manos a la obra!
 
+El objetivo ahora es modificar el código de Testing1 para modelar la situación que se describe a continuación:
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/cab6c269-552f-4897-80cc-a777bf943d3f" alt="img005" width="800"/>
 </p>
+
+***Pregunta problema: ¿Cuál es el espesor hemireductor equivalente en Pb para un haz de fotones de 662keV?***
 
 ## Generador de primarios
 
