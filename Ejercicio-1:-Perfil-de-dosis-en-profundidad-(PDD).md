@@ -170,7 +170,29 @@ Para ejecutar una corrida larga de la simulación no es necesario activar la int
 
 [[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
 
+**Single proton vs proton beam**
+
+<p align="center">
+<img width="800" alt="single_proton" src="https://github.com/acsevillam/G4Training/assets/34175617/8d33a87b-616c-456b-bc4e-e80f664e372f">
+</p>
+
+<p align="center">
+<img width="800" alt="proton_beam" src="https://github.com/acsevillam/G4Training/assets/34175617/12c98cff-f56d-48f6-8f1f-62b3672a0b60">
+</p>
+
+**Perfiles de dosis en profundidad para haces de protones**
+
 <p align="center">
 <img src="https://github.com/acsevillam/G4Training/assets/34175617/3ccb4813-2fa0-4efb-a98a-64630a2ca482" alt="img006" width="800"/>
 </p>
+
+**Conformación de la dosis en protonterapia**
+
+<p align="center">
+<img src="https://github.com/acsevillam/G4Training/assets/34175617/c16698bd-5193-4e51-aed6-b9fb8dbb1b61" alt="img006" width="800"/>
+</p>
+
+**Fluencia de protones en profundidad y rango proyectado**
+
+
 
