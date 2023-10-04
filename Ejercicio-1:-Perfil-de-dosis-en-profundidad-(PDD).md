@@ -108,7 +108,7 @@ _Testing1/src/T1DetectorContruction.cc:111 => Step 2A_
 
 ## Scoring
 
-Step 3. Guarde la información de los eventos que depositan energía en el volumen sensible
+Step 3. Guarde la información de la energía depositada en el volumen sensible:
 
 _Testing1/Testing1.cc:45 => Step 3A_
 
@@ -168,9 +168,7 @@ Para ejecutar una corrida larga de la simulación no es necesario activar la int
 
 ## Análisis de datos
 
-Cómo resultado de la ejecución de la simulación fueron creados dos archivos en la ubicación `$G4WORK/Testing1/analysis` con los resultados de nuestra simulación. 
-
-[[Colaboratory | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]
+Resultado de la ejecución de la simulación fueron creados dos archivos en la ubicación `$G4WORK/Testing1/analysis` con los datos de salida de nuestra simulación. Para graficar estos resultados debemos acceder al siguiente notebook de python ([[Google colab | https://colab.research.google.com/github/acsevillam/G4Training/blob/plotting/PDD.ipynb]]), importar los archivos de salida y correr todas las celdas.
 
 **Single proton vs proton beam**
 
