@@ -1,7 +1,5 @@
 **I JORNADA DE ENTRENAMIENTO EN SIMULACIÓN GEANT4** 
-
 **Universidad del Atlántico** 
-
 Barranquilla, 26 de octubre de 2023
 
 1. Presentación
