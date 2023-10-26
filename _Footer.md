@@ -1,4 +1,6 @@
-**VI UNIANDES PARTICLE DETECTOR SCHOOL**
+** I JORNADA DE ENTRENAMIENTO EN SIMULACIÓN GEANT4 **
+** Universidad del Atlántico **
+** Barranquilla, 26 de octubre de 2023 **
 
 1. Presentación
 2. [[Preguntas frecuentes | 2. Preguntas frecuentes]]
@@ -8,3 +10,6 @@
 5. Ejercicios:
     * [[Ejercicio 1: Perfil de dosis en profundidad (PDD)]]
     * [[Ejercicio 2: Espesor hemireductor (HVL)]]
+6. Eventos
+    * (2023-10) VI UNIANDES particle detector school - Universidad de los Andes
+    * (2023-10) I Jornada de entrenamiento en simulación Geant4 - Universidad del Atlántico
