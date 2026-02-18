@@ -4,7 +4,7 @@ Barranquilla, 26 de octubre de 2023
 
 1. Presentación
 2. [[Preguntas frecuentes | 2. Preguntas frecuentes]]
-3. [[Manual de instalación | 3. Manual de instalación v05 (Geant4‐11.1.2)]]
+3. [[Manual de instalación | 3. Manual de instalación v06 (Geant4‐11.4.0)]]
     * [[Geant4 Virtual Machine | https://geant4.lp2ib.in2p3.fr/]]
 4. [[Conceptos básicos | 4. Conceptos básicos]]
 5. Ejercicios:
